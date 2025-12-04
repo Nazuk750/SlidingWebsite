@@ -1,0 +1,176 @@
+Create a complete multi-page sliding website project named “StudyNest”.
+Use HTML, CSS, JavaScript, and a database (use Replit DB or JSON-based storage).
+Follow all instructions perfectly.
+
+🔹 Project Requirements:
+
+The website must have these pages/sections:
+
+Home Page
+
+Top-left: StudyNest logo (cute, modern text logo)
+
+Top-right navbar with links:
+
+Home
+
+Dashboard
+
+Notes
+
+Tools
+
+Contact
+
+Login / Register buttons
+
+Background: soft gradient / abstract modern shapes
+
+A hero text: “Your Personal Study Universe”
+
+A CTA button: “Get Started” (scrolls to dashboard)
+
+Smooth sliding navigation between pages
+
+Dashboard Page
+
+Cards showing:
+
+“My Notes”
+
+“Summarizer”
+
+“To-Do Tasks”
+
+“Study Timer”
+
+Each card should have icons and hover animations
+
+Clean professional layout
+
+Notes Page
+
+A notes editor
+
+A save notes feature connected to database
+
+List of saved notes displayed below
+
+Beautiful UI + buttons + animations
+
+Tools Page
+
+“AI-like Summary Tool” (no API, simple rule-based summary)
+
+Task tracker
+
+Motivational quote generator
+
+All tools must look aesthetic with glassmorphism cards
+
+Contact Page
+
+Cute, simple contact form
+
+Name, email, message
+
+Submit button with hover effects
+
+A small footer with “Made with ❤️ by StudyNest”
+
+🔹 Login & Register (Full Working)
+
+Create two pages/sections: Login and Register
+
+Register form fields:
+
+Name
+
+Email
+
+Password
+
+Confirm Password
+
+Login form fields:
+
+Email
+
+Password
+
+Use Replit Database (key-value) to store user accounts
+
+Validate passwords
+
+If login successful → redirect to Dashboard
+
+If wrong → show error message
+
+🔹 UI Requirements:
+
+Stunning aesthetic design
+
+Soft gradients
+
+Glassmorphism sections
+
+Rounded corners
+
+Smooth transitions
+
+Light + clean premium look
+
+Fully responsive
+
+No empty pages — add meaningful content everywhere
+
+🔹 Technical Requirements:
+
+Use this file structure:
+
+index.html
+
+dashboard.html
+
+notes.html
+
+tools.html
+
+contact.html
+
+login.html
+
+register.html
+
+style.css
+
+script.js
+
+auth.js
+
+database.js
+
+Implement sliding page navigation using JS (smooth scroll).
+
+Use script.js for UI, animations, smooth scroll.
+
+Use auth.js for login/register logic.
+
+Use database.js for saving notes & user data.
+
+🔹 Content to Add Automatically:
+
+Dummy text where needed
+
+Sample notes
+
+Sample motivational quotes
+
+Sample tasks in dashboard
+
+Placeholders for all tools
+
+🔹 Final Output:
+
+Generate the complete source code for all pages and all files.
+Ensure everything is connected and fully working."*
